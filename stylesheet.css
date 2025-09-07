@@ -1,0 +1,32 @@
+h1{
+    text-align: center;
+}
+.box{
+    
+    width: 420px;
+    height: 100px;
+margin: 20px;
+margin-left: 37%;
+border: 2px black solid;
+
+
+
+
+
+}
+.box input{
+
+margin: 3px;
+
+}
+.result{
+
+    width :500px;
+    height: auto;
+    margin-left: 34%;
+    border: 2px black solid;
+}
+.result .box_result{
+
+transition: all .5s;
+}
